@@ -1,0 +1,20 @@
+{
+  "name": "careercraft-ai",
+  "private": true,
+  "version": "1.0.0",
+  "description": "CareerCraft AI - Intelligent Resume & Portfolio Builder",
+  "scripts": {
+    "client": "npm run dev --prefix client",
+    "server": "npm run dev --prefix server",
+    "build": "npm run build --prefix client",
+    "start": "npm start --prefix server"
+  },
+  "keywords": [
+    "mern",
+    "resume-builder",
+    "portfolio",
+    "gemini-ai"
+  ],
+  "author": "",
+  "license": "MIT"
+}
